@@ -1,0 +1,8 @@
+metric,value
+original_records,70000.0
+duplicate_review_ids,0.0
+processed_records,69998.0
+empty_reviews_removed,2.0
+short_reviews,21510.0
+mean_characters,56.82
+median_characters,21.0
